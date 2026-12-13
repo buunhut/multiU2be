@@ -1,0 +1,31 @@
+// Màu sắc dùng chung
+$bg: #0f0f10;
+$panel: #1a1a1d;
+$line: #2c2c31;
+$input-bg: #111114;
+$text: #e8e8ea;
+$muted: #9a9aa2;
+$accent: #ff3b3b;
+$ok: #22c55e;
+
+// Breakpoint – khớp với src/lib/breakpoints.js
+$bp-mobile: 600px;
+$bp-tablet: 1024px;
+
+@mixin mobile {
+  @media (max-width: $bp-mobile) {
+    @content;
+  }
+}
+
+@mixin tablet {
+  @media (max-width: $bp-tablet) {
+    @content;
+  }
+}
+
+@mixin touch {
+  @media (hover: none) {
+    @content;
+  }
+}
